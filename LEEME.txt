@@ -1,0 +1,22 @@
+MOMENTOS DIGITALES SP
+Jenny Tejada · 43 años · Hermanas del Alma
+Jardín de Ensueño — V13, lista para publicar
+
+1. Descomprime este ZIP.
+2. Para usar GitHub Pages, crea un repositorio llamado Jenny-43-Hermanas-del-Alma
+   en la cuenta momentosdigitalessp. Sube index.html, la carpeta assets y .nojekyll
+   a la raíz de la rama main. No subas el ZIP sin descomprimir.
+3. Habilita Pages desde la rama main, carpeta raíz.
+   Enlace previsto:
+   https://momentosdigitalessp.github.io/Jenny-43-Hermanas-del-Alma/
+4. Una vez activo, prueba el enlace en el teléfono y compártelo por WhatsApp.
+   La vista previa usa assets/portada-whatsapp.jpg (1200 x 630).
+   La historia de Instagram usa assets/portada-instagram.jpg (1080 x 1920).
+   Si eliges otro nombre de repositorio o dominio, actualiza urlPublica,
+   canonical y los metadatos OG / Twitter del index.html.
+5. Para probar localmente, abre la carpeta completa en Visual Studio Code
+   y ejecuta Live Server desde index.html. Los recursos se encuentran en assets.
+
+Contiene las 12 fotos, los 2 videos disponibles (Lorena e Ingrid), música provisional,
+y todas las animaciones de V13. No se publicó ni modificó GitHub.
+Publica las fotografías y videos solo con la autorización de sus titulares.
